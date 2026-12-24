@@ -1,0 +1,95 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (C) 2026 Waseem Anjum */
+:root {
+  --carcass: #e4e5e5;
+  --front: #f7f7f7;
+  --sheet: #ffffff;
+  --well: #d9dada;
+  --hover: #ebecec;
+  --press: #dcdddd;
+  --ink: #17181a;
+  --soft: #4c4f53;
+  --faint: #5f6367;
+  --rule: #d0d2d3;
+  --rule-strong: #a0a3a6;
+  --blue: #1d3fa6;
+  --blue-deep: #16317f;
+  --blue-wash: #e3e8f7;
+  --on-blue: #ffffff;
+  --brass: #ab8436;
+  --brass-dim: #cdb27c;
+  --brass-card: #fffdf8;
+  --red: #a62b1f;
+  --red-wash: #f8e7e4;
+  --shade: rgb(20 20 20 / 0.16);
+  --shade-deep: rgb(20 20 20 / 0.26);
+  --backdrop: rgb(30 30 30 / 0.34);
+  --paper: #ffffff;
+  --paper-ink: #111213;
+  --paper-faint: #66696d;
+  --paper-red: #a62b1f;
+  --reg-own: #86898c;
+  --reg-new: #1d3fa6;
+  color-scheme: light;
+
+  --t11: 11px;
+  --t12: 12px;
+  --t13: 13px;
+  --t15: 15px;
+  --t20: 20px;
+  --control: 28px;
+  --radius: 3px;
+  --radius-float: 6px;
+  --quick: 120ms;
+  --slide: 180ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+:root[data-theme="dark"] {
+  --carcass: #191918;
+  --front: #242423;
+  --sheet: #2c2c2a;
+  --well: #141413;
+  --hover: #30302e;
+  --press: #3a3a37;
+  --ink: #efefec;
+  --soft: #b9b9b3;
+  --faint: #9b9b94;
+  --rule: #383835;
+  --rule-strong: #64645e;
+  --blue: #9db4ff;
+  --blue-deep: #b9c9ff;
+  --blue-wash: #262e4a;
+  --on-blue: #101628;
+  --brass: #a98a4c;
+  --brass-dim: #5d5033;
+  --brass-card: #2f2d29;
+  --red: #f09a8c;
+  --red-wash: #43241f;
+  --shade: rgb(0 0 0 / 0.42);
+  --shade-deep: rgb(0 0 0 / 0.6);
+  --backdrop: rgb(0 0 0 / 0.55);
+  --paper: #242423;
+  --paper-ink: #f2f2ef;
+  --paper-faint: #9b9b94;
+  --paper-red: #f09a8c;
+  --reg-own: #82827b;
+  --reg-new: #9db4ff;
+  color-scheme: dark;
+}
+/* The ground button changes only where the user's fonts are shown. */
+[data-ground="black"] {
+  --paper: #0c0c0c;
+  --paper-ink: #f7f7f7;
+  --paper-faint: #a3a3a3;
+  --paper-red: #f09a8c;
+  --reg-own: #82827b;
+  --reg-new: #9db4ff;
+}
+[data-ground="white"] {
+  --paper: #ffffff;
+  --paper-ink: #0c0c0c;
+  --paper-faint: #66696d;
+  --paper-red: #a62b1f;
+  --reg-own: #86898c;
+  --reg-new: #1d3fa6;
+}

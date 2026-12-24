@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.ttf binary
+*.otf binary
+*.pdf binary
+*.docx binary
+*.png binary
+*.ico binary
+*.icns binary
+src-tauri/resources/sample/** -text
+src-tauri/resources/notices.txt -text linguist-generated

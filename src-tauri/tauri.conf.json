@@ -1,0 +1,49 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Typechest",
+  "version": "0.1.0",
+  "identifier": "com.typechest.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1446",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Typechest",
+        "width": 1360,
+        "height": 860,
+        "minWidth": 960,
+        "minHeight": 600,
+        "decorations": false,
+        "shadow": true,
+        "visible": false,
+        "dragDropEnabled": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' face: http://face.localhost; img-src 'self' data: blob:; connect-src 'self' ipc: http://ipc.localhost face: http://face.localhost; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+      "devCsp": "default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data: face: http://face.localhost; img-src 'self' data: blob:; connect-src 'self' ipc: http://ipc.localhost face: http://face.localhost ws://localhost:1446",
+      "dangerousDisableAssetCspModification": ["style-src"]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "Waseem Anjum",
+    "homepage": "https://fabwaseem.com/",
+    "license": "AGPL-3.0-only",
+    "category": "GraphicsAndDesign",
+    "shortDescription": "A type cabinet for every font you own",
+    "copyright": "Copyright © 2026 Waseem Anjum",
+    "resources": ["resources/sample/**/*", "resources/sample-job/*", "resources/LICENSE.txt", "resources/notices.txt"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper" },
+      "nsis": { "installMode": "currentUser", "installerIcon": "icons/icon.ico", "installerHooks": "installer.nsh" }
+    }
+  }
+}

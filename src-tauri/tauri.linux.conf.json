@@ -1,0 +1,21 @@
+{
+  "bundle": {
+    "targets": [
+      "appimage",
+      "deb",
+      "rpm"
+    ],
+    "linux": {
+      "deb": {
+        "depends": [
+          "fontconfig"
+        ]
+      },
+      "rpm": {
+        "depends": [
+          "fontconfig"
+        ]
+      }
+    }
+  }
+}

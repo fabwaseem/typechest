@@ -1,0 +1,39 @@
+name: Something is wrong
+description: A fault, a crash or a file that is read wrongly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please do not attach commercial fonts or private client files.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+      placeholder: "1. Open Jobs\n2. Add a PDF\n3. ..."
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Typechest version
+      description: Settings, About
+    validations: { required: true }
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows, Linux, macOS]
+    validations: { required: true }
+  - type: input
+    id: detail
+    attributes:
+      label: System version
+      placeholder: Windows 11 24H2, Ubuntu 24.04, macOS 15
+  - type: input
+    id: file
+    attributes:
+      label: Which program made the font or document?
